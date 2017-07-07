@@ -33,7 +33,7 @@ A template that will generate upsert functions:
 
 [https://github.com/profimedica/Templater/blob/master/Templates/SQL/UpsertProcedure.txt](https://github.com/profimedica/Templater/blob/master/Templates/SQL/UpsertProcedure.txt)
 
-**Embedded**
+**Used in...**
 
 The **Smart Developer** Visual Studio Extension is using the embedable version of **Ajuro Template Manager** to generate C# projects and manage the service entities across multiple code files:
 
