@@ -2,6 +2,8 @@
 
 **Demo**: [https://profimedica.github.io/Templater/](https://profimedica.github.io/Templater/)
 
+**Sample**: [https://github.com/profimedica/Templater/blob/master/Templates/SQL/UpsertProcedure.txt](https://github.com/profimedica/Templater/blob/master/Templates/SQL/UpsertProcedure.txt)
+
 With this template processor you can generate hundreds of lines of code easier, faster and with errors. 
 
 **Why?**
