@@ -35,4 +35,6 @@ A template that will generate upsert functions:
 
 **Embedded**
 
-The **Smart Developer** Visual Studio Extension is using the embedable version of **Ajuro Template Manager** to generate C# projects and manage the service entities across multiple code files.
+The **Smart Developer** Visual Studio Extension is using the embedable version of **Ajuro Template Manager** to generate C# projects and manage the service entities across multiple code files:
+
+[https://marketplace.visualstudio.com/items?itemName=profimedica.SmartDeveloper](https://marketplace.visualstudio.com/items?itemName=profimedica.SmartDeveloper)
