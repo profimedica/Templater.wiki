@@ -10,6 +10,17 @@ Instead of writing similar blocks of code for each entity, invest time and effor
 
 The text templates consists of _code sections_. 
 
-Code sections can occur in sequences or as children of other sections. 
+_Code Sections_ can occur in sequences or as children of other _Code Sections_. 
 
-Each section has a name. If the data model contain an object with the same name, the section will be replicated for each of it's child objects. The variables will be replaced with the values of those child objects accordingly.
+Each _Code Section_ has a name. If the data model contain an object with the same name, the _Code Section_ will be replicated for each of it's child objects. The variables will be replaced with the values of those child objects accordingly.
+
+You can define _Conditional Fragments_ in the template.
+
+A _Conditional Fragment_ contain a JavaScript condition that will be evaluated by your browser after the variable names where replaced with variable values. This way, you can create value specific algorithms, giving you unlimited power.
+
+_Conditional Fragments_ can not contain child _Conditional Fragments_ in this implementation.
+
+_Variable Dictionary_ are something that can make your template burn.
+
+Let me explain with this example: You crate a template for both C# and SQL for your entities. But you know the DB data types are different than the C# data types. With a _Variable Dictionary_ you just define the mapping between the data types. My template processor will consider your mapping when you require it. Is so simple!
+
