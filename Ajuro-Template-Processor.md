@@ -32,3 +32,7 @@ Let me explain with this example: You crate a template for both C# and SQL for y
 A template that will generate upsert functions:
 
 [https://github.com/profimedica/Templater/blob/master/Templates/SQL/UpsertProcedure.txt](https://github.com/profimedica/Templater/blob/master/Templates/SQL/UpsertProcedure.txt)
+
+**Embedded**
+
+The **Smart Developer** Visual Studio Extension is using the embedable version of **Ajuro Template Manager** to generate C# projects and manage the service entities across multiple code files.
