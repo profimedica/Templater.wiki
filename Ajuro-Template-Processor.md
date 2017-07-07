@@ -29,4 +29,6 @@ Let me explain with this example: You crate a template for both C# and SQL for y
 
 **Template Example**
 
+A template that will generate upsert functions
+
 [https://github.com/profimedica/Templater/blob/master/Templates/SQL/UpsertProcedure.txt](https://github.com/profimedica/Templater/blob/master/Templates/SQL/UpsertProcedure.txt)
