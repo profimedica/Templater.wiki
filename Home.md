@@ -22,5 +22,5 @@ _Conditional Fragments_ can not contain child _Conditional Fragments_ in this im
 
 _Variable Dictionary_ are something that can make your template burn.
 
-Let me explain with this example: You crate a template for both C# and SQL for your entities. But you know the DB data types are different than the C# data types. With a _Variable Dictionary_ you just define the mapping between the data types. My template processor will consider your mapping when you require it. Is so simple!
+Let me explain with this example: You crate a template for both C# and SQL for your entities. But you know the DB data types are different than the C# data types. With a _Variable Dictionary_ you just define the mapping between the data types. This template processor will consider your mapping when you require it. Is so simple!
 
