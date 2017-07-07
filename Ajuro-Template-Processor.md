@@ -1,4 +1,6 @@
-[https://profimedica.github.io/Templater/](https://profimedica.github.io/Templater/)
+**Code**: [https://github.com/profimedica/Templater](https://github.com/profimedica/Templater)
+
+**Demo**: [https://profimedica.github.io/Templater/](https://profimedica.github.io/Templater/)
 
 With this template processor you can generate hundreds of lines of code easier, faster and with errors. 
 
