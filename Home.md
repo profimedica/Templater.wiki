@@ -8,7 +8,7 @@ Instead of writing similar blocks of code for each entity, invest time and effor
 
 **How it works?**
 
-The text templates consists of code sections. 
+The text templates consists of _code sections_. 
 
 Code sections can occur in sequences or as children of other sections. 
 
