@@ -2,6 +2,8 @@
 
 **Demo**: [https://profimedica.github.io/Templater/](https://profimedica.github.io/Templater/)
 
+**As a tool**: [https://profimedica.github.io/Templater?processor=TabbedToTable](https://profimedica.github.io/Templater?processor=TabbedToTable)
+
 
 With this template processor you can generate hundreds of lines of code easier, faster and with errors. 
 
