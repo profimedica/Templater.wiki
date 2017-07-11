@@ -25,18 +25,21 @@
 | Used for enumerations: A and B and C
 |-
 | @~Expression~@~Output~@ 
-| Conditional Output
-| Outout is printed when condition is evaluated in JavaScript as true
+| Conditional Fragment
+| Outout is ignored when condition is not evaluated in JavaScript as true
 |-
 | ================= Vars begin
-| Begining of variables block
-| 
-|-
+| Data Model
 | ================= Vars end
-| End of variables block
-| 
+|-
+| ================= Fragment ? begin
+| Code Section
+| ================= Fragment ? end
+|-
+| @``Dic``@``?``@
+| Translated Lookup
+| Translate actual value according to Dic dictionary
 |}
-
 ***
 
 
