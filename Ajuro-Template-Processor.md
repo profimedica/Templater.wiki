@@ -2,7 +2,7 @@
 
 **Demo**: [https://profimedica.github.io/Templater/](https://profimedica.github.io/Templater/)
 
-**Or**: [Use it to generate Wiki table from tab separated values](https://profimedica.github.io/Templater/JS_Embedable/index.html?processor=TabbedToTable)
+**Or**: [Use it as a tool](https://profimedica.github.io/Templater/JS_Embedable/index.html?processor=TabbedToTable)  to generate Wiki table from tab separated values
 
 With this template processor you can generate hundreds of lines of code easier, faster and with errors. 
 
