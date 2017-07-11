@@ -1,11 +1,12 @@
 ***
+## Links
 **Code**: [https://github.com/profimedica/Templater](https://github.com/profimedica/Templater)
 
 **Demo**: [https://profimedica.github.io/Templater/](https://profimedica.github.io/Templater/)
 
 **Or**: [Use it as a tool](https://profimedica.github.io/Templater/JS_Embedable/index.html?processor=TabbedToTable)  to generate Wiki table from tab separated values.
 ***
-**Syntax**
+## Syntax
 
 | Marker | Doc | Obs |
 | --- | --- | --- |
@@ -17,15 +18,18 @@
 | === Fragment ? begin | Code Section | === Fragment ? end |
 | @\`\`Dic\`\`@\`\`?\`\`@ | Translated Lookup | Translate actual value according to Dic dictionary |
 ***
+## Examples
 
 
+***
+## Usage
 With this template processor you can generate hundreds of lines of code easier, faster and without errors. 
 
-**Why?**
+**### Why?**
 
 Instead of writing similar blocks of code for each entity, invest time and effort in each variable, you can write a reusable text template.
 
-**How it works?**
+**### How it works?**
 
 The text templates consists of _code sections_. 
 
@@ -43,13 +47,13 @@ _Variable Dictionary_ are something that can make your template burn.
 
 Let me explain with this example: You crate a template for both C# and SQL for your entities. But you know the DB data types are different than the C# data types. With a _Variable Dictionary_ you just define the mapping between the data types. This template processor will consider your mapping when you require it. Is so simple!
 
-**Template Example**
+**### Template Example**
 
 A template that will generate upsert functions:
 
 [https://github.com/profimedica/Templater/blob/master/Templates/SQL/UpsertProcedure.txt](https://github.com/profimedica/Templater/blob/master/Templates/SQL/UpsertProcedure.txt)
 
-**Used in...**
+**### Used in...**
 
 The **Smart Developer** Visual Studio Extension is using the embedable version of **Ajuro Template Manager** to generate C# projects and manage the service entities across multiple code files:
 
