@@ -12,7 +12,7 @@
 | @{...}@ | Replace with actual value | |
 | @[...]@ | Replace with lowercase value | |
 | @^...^@ | Ignore on first line | Used for enumerations: A and B and C |
-| @~Expression~@~Output~@ | Conditional Fragment | Outout is ignored when condition is not evaluated in JavaScript as true |
+| @\~Expression\~@\~Output\~@ | Conditional Fragment | Outout is ignored when condition is not evaluated in JavaScript as true |
 | === Vars begin | Data Model | === Vars end |
 | === Fragment ? begin | Code Section | === Fragment ? end |
 | @\`\`Dic\`\`@\`\`?\`\`@ | Translated Lookup | Translate actual value according to Dic dictionary |
