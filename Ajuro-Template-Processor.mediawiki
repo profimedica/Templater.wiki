@@ -5,6 +5,53 @@
 
 **Or**: [Use it as a tool](https://profimedica.github.io/Templater/JS_Embedable/index.html?processor=TabbedToTable)  to generate Wiki table from tab separated values.
 ***
+**Syntax**
+
+{| class="wikitable"
+| Marker
+| Example
+| Output
+| Doc
+| Obs
+|-
+| @{?}@
+| @{Var}@
+| My_Value
+| Replace with actual value
+| 
+|-
+| @[?]@
+| @[Var]@
+| my_value
+| Replace with lowercase value
+| 
+|-
+| @^?^@
+| @^AND^@
+| ,
+| Ignore on first line
+| Used for enumerations: A and B and C
+| 
+|-
+| @~Expression~@~Output~@ 
+| @~typeof( Skeep ) === 'undefined'~@~Skeep is not defined~@ 
+| Skeep is not defined
+| Conditional Output
+| Outout is printed when condition is evaluated in JavaScript as true
+|-
+| ================= Vars begin
+| 
+| 
+| Begining of variables block
+| ================= Vars end
+| 
+| 
+| End of variables block
+| 
+|}
+
+***
+
 
 With this template processor you can generate hundreds of lines of code easier, faster and without errors. 
 
