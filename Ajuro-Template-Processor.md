@@ -13,6 +13,7 @@
 | @{...}@ | Replace with actual value | |
 | @[...]@ | Replace with lowercase value | |
 | @^...^@ | Ignore on first line | Used for enumerations: A and B and C |
+| @## expression ##@ | Print expressionresult | All purpose |
 | @\~Expression\~@\~Output\~@ | Conditional Fragment | Outout is ignored when condition is not evaluated in JavaScript as true |
 | === Vars begin | Data Model | === Vars end |
 | === Fragment A begin 15 | Code Section | Print 15 times the fragment A  |
