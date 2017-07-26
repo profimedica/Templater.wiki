@@ -4,6 +4,8 @@
 
 **Demo**: [https://profimedica.github.io/Templater/](https://profimedica.github.io/Templater/)
 
+**C# Embeded** [https://marketplace.visualstudio.com/items?itemName=profimedica.SmartDeveloper](https://marketplace.visualstudio.com/items?itemName=profimedica.SmartDeveloper)
+
 **Or**: [Use it as a tool](https://profimedica.github.io/Templater/JS_Embedable/index.html?processor=TabbedToTable)  to generate Wiki table from tab separated values.
 ***
 ## Syntax
