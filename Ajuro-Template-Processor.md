@@ -1,4 +1,4 @@
-_You might also be interested in my [Business Investigator](https://github.com/profimedica/BusinessInvestigator/wiki/Ajuro-Business-Investigator) - A tool that can bring light in your DB._
+_You might also be interested in my [Business Processor](https://github.com/profimedica/BusinessInvestigator/wiki/Ajuro-Business-Investigator) - A tool that can bring light in your DB._
 
 ***
 ## Links
