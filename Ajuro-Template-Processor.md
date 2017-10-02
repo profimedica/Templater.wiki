@@ -4,7 +4,7 @@ _You might also be interested in my [Business Processor](https://github.com/prof
 ## Links
 **Code**: [https://github.com/profimedica/Templater](https://github.com/profimedica/Templater)
 
-**Demo**: [https://github.com/profimedica/Templater/blob/master/Advanced/index.html](https://github.com/profimedica/Templater/blob/master/Advanced/index.html)
+**Demo**: [https://profimedica.github.io/Templater/Advanced/index.html](https://github.com/profimedica/Templater/blob/master/Advanced/index.html)
 
 **C# Embeded** [https://marketplace.visualstudio.com/items?itemName=profimedica.SmartDeveloper](https://marketplace.visualstudio.com/items?itemName=profimedica.SmartDeveloper)
 
