@@ -1,6 +1,7 @@
 _You might also be interested in my [Business Processor](https://github.com/profimedica/BusinessProcessor/wiki/Ajuro-Business-Processor) - A tool that can bring light in your DB._
 
-*** Free Templates
+***
+### Free Templates
 
 You can download **[AJP-Templates](profimedica.github.io/AJP-Templates)** for free. 
 And you can help us extend our templates library. 
