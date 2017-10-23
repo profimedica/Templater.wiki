@@ -1,6 +1,20 @@
 _You might also be interested in my [Business Processor](https://github.com/profimedica/BusinessProcessor/wiki/Ajuro-Business-Processor) - A tool that can bring light in your DB._
 
 ***
+## Install
+
+Ajuro Template Processor comes in 3 flavors:
+
+1) Typescript: [Smart Template Processor](https://marketplace.visualstudio.com/items?itemName=profimedica.smarttemplateprocessor). Is an extension that can be installed as a Visual Studio Code extension.
+
+3) WEB: [Ajuro Template Processor](https://profimedica.github.io/Templater/Advanced/index.html). Can also work from a C# Windows Forms WebBrowser control.
+
+2) C#: [Smart Developer](https://marketplace.visualstudio.com/items?itemName=profimedica.SmartDeveloper). Is a Visual Studio extension that can use either the web processor or a local copy of it to inject the generated code fragments into your solution. It also manage the windows service that is under development, saving a lot of manageent time.
+
+You can download **[AJP-Templates](profimedica.github.io/AJP-Templates) for free. 
+And you can help us extend our templates library. 
+
+***
 ## Links
 **Code**: [https://github.com/profimedica/Templater](https://github.com/profimedica/Templater)
 
