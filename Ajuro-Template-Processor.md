@@ -3,7 +3,7 @@ _You might also be interested in my [Business Processor](https://github.com/prof
 ***
 ### Free Templates
 
-You can download **[AJP-Templates](profimedica.github.io/AJP-Templates)** for free. 
+You can download **[AJP-Templates](https://profimedica.github.io/AJP-Templates)** for free. 
 And you can help us extend our templates library. 
 
 ***
